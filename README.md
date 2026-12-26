@@ -90,4 +90,5 @@ When reporting a bug, include the output of
 
 ## License
 
-[MIT](LICENSE)
+Created by [ilyasKerrouche](https://github.com/ilyasKerrouche). Released under the [MIT license](LICENSE):
+you can use, change and share it, as long as you keep the copyright notice.
